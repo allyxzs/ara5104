@@ -1,0 +1,33 @@
+{
+ "n": 5104,
+ "name": "Platform Games Curator",
+ "function": "platform games curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#5390d9",
+ "layout": "arcade",
+ "port": 51040,
+ "defaults": [
+  30.0,
+  7.5,
+  2.0,
+  6.0
+ ],
+ "result": [
+  22.5,
+  3.75,
+  19.5,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (platform levels)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M16 92 h34 M58 70 h34 M24 48 h30 M66 28 h30\" stroke=\"#5390d9\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"34\" cy=\"78\" r=\"8\" fill=\"#5390d9\"/><path d=\"M96 28 l-6-12 M96 28 l8-10\" stroke=\"#5390d9\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
